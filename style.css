@@ -1,0 +1,178 @@
+/* base page styles */
+body {
+    color: blue;
+    background: white;
+    font-family: Arial;
+}
+/*  header  */
+.element {
+    position: absolute;
+    left: 87px;
+    top: 35px;
+}
+
+.about {
+    position: absolute;
+    left: 87px;
+    top: 150px;
+}
+
+.p {
+    position: absolute;
+    left: 87px;
+    top: 300px;
+    color: gray;
+}
+
+.email-section {
+    position: absolute;
+    left: 87px;
+    top: 340px;
+    color: purple;
+}
+/*  form fields  */
+/* blue left border in email box */
+.login {
+    position: absolute;
+    left: 87px;
+    top: 395px;
+    color: gray;
+    width: 500px;
+    height: 75px;
+    padding-left: 15px;
+    padding-top: 10px;
+    border: 1px solid gray;
+    border-left: 2px solid blue;
+}
+
+.password {
+    position: absolute;
+    left: 87px;
+    top: 481px;
+    color: gray;
+    width: 500px;
+    height: 75px;
+    padding-left: 15px;
+    padding-top: 10px;
+    border: 1px solid gray;
+}
+/* the actual input boxes, no border since the wrapper has one */
+.type {
+    width: 450px;
+    border: none;
+    font-size: 16px;
+    color: blue;
+    
+}
+
+.remember {
+    position: absolute;
+    left: 117px;
+    top: 590px;
+    color: gray;
+}
+
+.forgot {
+    position: absolute;
+    left: 475px;
+    top: 592px;
+    color: gray;
+}
+/*  buttons  */
+/* filled blue  */
+.login-button {
+    position: absolute;
+    left: 87px;
+    top: 645px;
+    width: 130px;
+    height: 55px;
+    color: white;
+    background-color: blue;
+    border: 1px solid blue;
+}
+
+.signup {
+    position: absolute;
+    left: 250px;
+    top: 645px;
+    width: 130px;
+    height: 55px;
+    color: blue;
+    background-color: white;
+    border: 1px solid blue;
+}
+/*  social logins  */
+
+.with {
+    position: absolute;
+    left: 87px;
+    top: 740px;
+    color: gray;
+}
+
+.facebook {
+    position: absolute;
+    left: 270px;
+    top: 740px;
+}
+
+.linkedin {
+    position: absolute;
+    left: 420px;
+    top: 740px;
+}
+
+.google {
+    position: absolute;
+    left: 565px;
+    top: 740px;
+}
+/* right side: menu + image  */
+.right {
+    position: absolute;
+    left: 660px;
+    right: 0px;
+    top: 0px;
+    height: 790px;
+    background-color:  lightgray;
+}
+/* underline shows the current page */
+.home {
+    position: absolute;
+    left: 130px;
+    top: 55px;
+    color: gray;
+    font-size: 20px;
+    border-bottom: 3px solid blue;
+}
+
+.about-us {
+    position: absolute;
+    left: 250px;
+    top: 55px;
+    color: gray;
+    font-size: 20px;
+}
+
+.blog {
+    position: absolute;
+    left: 390px;
+    top: 55px;
+    color: gray;
+    font-size: 20px;
+}
+
+.pricing {
+    position: absolute;
+    left: 480px;
+    top: 55px;
+    color: gray;
+    font-size: 20px;
+}
+
+.cyclistt {
+    position: absolute;
+    left: 135px;
+    top: 190px;
+    width: 430px;
+}
